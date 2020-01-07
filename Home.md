@@ -1,7 +1,5 @@
 Welcome to the FashionMNIST wiki!
 
-Fashion-MNIST is a dataset of Zalando's article images—consisting of a training set of 60,000 examples and a test set of 10,000 examples. Each example is a 28x28 grayscale image, associated with a label from 10 classes. Zalando intends Fashion-MNIST to serve as a direct drop-in replacement for the original MNIST dataset for benchmarking machine learning algorithms. It shares the same image size and structure of training and testing splits.
+Fashion-MNIST is a dataset of Zalando's article images. It consist of a training set of 60,000 examples and a test set of 10,000 examples. Each example is a 28x28 grayscale image, associated to with a label from 10 clothing classes. Zalando's Fashion-MNIST seeks to replace the original MNIST dataset for setting the standard machine learning algorithms. It shares the same image size and structure of training and test datasets.
 
-The original MNIST dataset contains a lot of handwritten digits. Members of the AI/ML/Data Science community love this dataset and use it as a benchmark to validate their algorithms. In fact, MNIST is often the first dataset researchers try. "If it doesn't work on MNIST, it won't work at all", they said. "Well, if it does work on MNIST, it may still fail on others."
-
-Zalando seeks to replace the original MNIST dataset!
+The original MNIST dataset has handwritten digits while Fashion-MNIST has differentiated clothing items from 10 different classes. This dataset is very popular among members of the AI/ML/Data Science community, and most members use it as a point of reference to support their algorithms.
